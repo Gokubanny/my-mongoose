@@ -1,0 +1,22 @@
+{
+  "name": "mongodb-contact-crud",
+  "version": "1.0.0",
+  "description": "MongoDB CRUD operations for contact management",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.js",
+    "atlas": "node mongodb-atlas.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.1.0",
+    "mongoose": "^7.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["mongodb", "crud", "contact", "database"],
+  "author": "",
+  "license": "ISC"
+}
